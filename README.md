@@ -81,18 +81,3 @@ Software Engineer with **4+ years of experience** focused on **backend engineeri
     </td>
   </tr>
 </table>
-
----
-
-### GitHub Stats
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=capitaohelvio&show_icons=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=00BFBF&icon_color=0E8080&text_color=C9D1D9" alt="GitHub Stats" />
-  <img height="165" src="https://streak-stats.demolab.com/?user=capitaohelvio&hide_border=true&background=0d1117&stroke=0E8080&ring=00BFBF&fire=00BFBF&currStreakLabel=00BFBF&sideNums=C9D1D9&currStreakNum=C9D1D9&dates=8B949E&sideLabels=8B949E" alt="GitHub Streak" />
-</div>
-
-<br />
-
-<div align="center">
-  <img height="145" src="https://github-readme-stats.vercel.app/api/top-langs/?username=capitaohelvio&layout=compact&hide_border=true&bg_color=0d1117&title_color=00BFBF&text_color=C9D1D9" alt="Top Languages" />
-</div>
