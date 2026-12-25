@@ -1,9 +1,5 @@
 <div align="center">
 
-<p align="right">
-  <a href="README.md"><strong>EN</strong></a> · <a href="README.pt.md">PT</a>
-</p>
-
 # Hélvio António Capitão
 
 ### Software Engineer · Backend, Distributed Systems, Data & AI
@@ -26,10 +22,15 @@
 
 ### About
 
-Software Engineer with **4+ years of experience** focused on **backend engineering**, **distributed systems**, **systems architecture**, **data engineering**, and **AI engineering**.
+Software Engineer with **4+ years of experience** focused on **backend engineering**, **distributed systems**, **systems architecture**, **data engineering**, and **AI engineering**, guided by **Clean Architecture**, **Domain-Driven Design (DDD)**, and **SOLID** principles.
 
-- **Experience:** MoneyFlow · Tecno Excelência (Software Engineer & Java Instructor) · Inodev · Proficell · PNA projects
-- **Architecture:** Clean Architecture · Domain-Driven Design (DDD) · SOLID
+### Experience
+
+- **MoneyFlow** · Software Engineer (Remote)
+- **Tecno Excelência** · Software Engineer & Java Instructor
+- **Inodev** · Backend Developer
+- **Proficell** · Software Engineering Intern
+- **PNA** · Project Contributions
 
 ---
 
@@ -66,6 +67,7 @@ Software Engineer with **4+ years of experience** focused on **backend engineeri
       <img src="https://img.shields.io/badge/IntelliJ_IDEA-0d1117?style=for-the-badge&logo=intellijidea&logoColor=white" alt="IntelliJ IDEA" />
       <img src="https://img.shields.io/badge/DataGrip-0d1117?style=for-the-badge&logo=datagrip&logoColor=22D88F" alt="DataGrip" />
       <img src="https://img.shields.io/badge/VS_Code-0d1117?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC" alt="VS Code" />
+      <img src="https://img.shields.io/badge/Claude-0d1117?style=for-the-badge&logo=anthropic&logoColor=D97757" alt="Claude" />
     </td>
   </tr>
 </table>
@@ -84,4 +86,3 @@ Software Engineer with **4+ years of experience** focused on **backend engineeri
 <div align="center">
   <img height="145" src="https://github-readme-stats.vercel.app/api/top-langs/?username=capitaohelvio&layout=compact&hide_border=true&bg_color=0d1117&title_color=00BFBF&text_color=C9D1D9" alt="Top Languages" />
 </div>
-
