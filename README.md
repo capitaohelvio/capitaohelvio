@@ -2,7 +2,7 @@
 
 # Hélvio António Capitão
 
-### Software Engineer · Backend & Distributed Systems  · Data  · AI
+### Software Engineer · Backend & Distributed Systems
 
 <p>
   <a href="https://helviocapitao.online" target="_blank">
@@ -22,9 +22,9 @@
 
 ### About
 
-Software Engineer with **4+ years of experience** in backend development, distributed systems, systems architecture, and data engineering. Computer Engineering student at **ISPTEC**, Luanda, Angola.
+Software Engineer focused on **backend engineering**, **distributed systems**, **systems architecture**, and **data engineering**, with 4+ years of experience.
 
-- **Experience:** MoneyFlow · Tecno Excelência (Engineer & Java Instructor) · Inodev · Proficell · PNA projects
+- **Experience:** MoneyFlow · Tecno Excelência (Software Engineer & Java Instructor) · Inodev · Proficell · PNA projects
 - **Architecture:** Clean Architecture · Domain-Driven Design (DDD) · SOLID
 
 ---
@@ -41,15 +41,22 @@ Software Engineer with **4+ years of experience** in backend development, distri
       <img src="https://img.shields.io/badge/SQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="SQL" />
     </td>
     <td valign="top" width="50%">
-      <strong>Backend, Data & Tools</strong><br><br>
+      <strong>Backend & Data</strong><br><br>
       <img src="https://img.shields.io/badge/Spring-0d1117?style=for-the-badge&logo=spring&logoColor=6DB33F" alt="Spring" />
       <img src="https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
-      <img src="https://img.shields.io/badge/Apache_Kafka-0d1117?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Kafka" />
+      <img src="https://img.shields.io/badge/Prisma-0d1117?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" />
+      <img src="https://img.shields.io/badge/Apache_Kafka-0d1117?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Apache Kafka" />
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <strong>Tools & Environment</strong><br><br>
       <img src="https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" />
       <img src="https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
+      <img src="https://img.shields.io/badge/Fedora-0d1117?style=for-the-badge&logo=fedora&logoColor=51A2DA" alt="Fedora" />
       <img src="https://img.shields.io/badge/IntelliJ_IDEA-0d1117?style=for-the-badge&logo=intellijidea&logoColor=white" alt="IntelliJ IDEA" />
       <img src="https://img.shields.io/badge/DataGrip-0d1117?style=for-the-badge&logo=datagrip&logoColor=22D88F" alt="DataGrip" />
-      <img src="https://img.shields.io/badge/Fedora-0d1117?style=for-the-badge&logo=fedora&logoColor=51A2DA" alt="Fedora" />
+      <img src="https://img.shields.io/badge/VS_Code-0d1117?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC" alt="VS Code" />
     </td>
   </tr>
 </table>
