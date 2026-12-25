@@ -71,7 +71,9 @@ Software Engineer with **4+ years of experience** focused on **backend engineeri
   <tr>
     <td colspan="2" valign="top">
       <strong>Cloud, Tools & Environment</strong><br><br>
-      <img src="https://img.shields.io/badge/AWS-0d1117?style=for-the-badge&logo=amazon&logoColor=FF9900" alt="AWS" />
+      <a href="https://aws.amazon.com" target="_blank">
+        <img src="https://skillicons.dev/icons?i=aws" height="28" alt="AWS" />
+      </a>
       <img src="https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" />
       <img src="https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
       <img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
