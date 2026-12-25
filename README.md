@@ -1,65 +1,85 @@
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=324F4F&height=120&section=header"/>
-  
-[![Typing SVG](https://readme-typing-svg.herokuapp.com/?color=0E8080&size=35&center=true&vCenter=true&width=1000&lines=Hello...,+I'm+Hélvio+Capitão;I'm+a+Software+Engineer+...;Be+Welcome!+:%29)](https://git.io/typing-svg)
-
-
-<div align="center">  
-  <img width="49%" height="195px" src="https://github-readme-stats.vercel.app/api?username=capitaohelvio&show_icons=true&count_private=true&hide_border=true&title_color=00bfbf&icon_color=00bfbf&text_color=c9d1d9&bg_color=0d1117" alt="Hélvio Capitão github stats" /> 
-  <img width="41%" height="195px" src="https://github-readme-stats.vercel.app/api/top-langs/?username=capitaohelvio&layout=compact&hide_border=true&title_color=00bfbf&text_color=00bfbf&bg_color=0d1117" />
-</div>
-
-
-[![Ashutosh's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=capitaohelvio&bg_color=000000&color=15e5a6&line=07e9a5&point=0a855c&area=true&hide_border=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
- 
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=capitaohelvio&theme=dracula&row=2&no-bg=true&column=3&margin-w=15&margin-h=15" /> 
-</p>
-
-<div align="center">  
-  <a href="https://www.linkedin.com/in/hélvio-capitão" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-    <a href ="mailto:capitaohelvio@gmail.com?subject=Assunto%20do%20Email&body=Corpo%20do%20Email"><img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white" target="_blank"></a>
-  
-</div> 
-
-### Main skills:
-
-
-### Backend Skills:
-![.NET](https://img.shields.io/badge/-.NET-0D1117?style=for-the-badge&logo=.net&labelColor=0D1117&textColor=0D1117)&nbsp;
-![C#](https://img.shields.io/badge/-C_sharp-0D1117?style=for-the-badge&logo=c_sharp&logoColor=1572B6&labelColor=0D1117)&nbsp;
-![SQL Sever](https://img.shields.io/badge/-SQL_Server-0D1117?style=for-the-badge&logo=sql_server&labelColor=0D1117)&nbsp;
-
-
-### Mobile Skills:
-![React Native](https://img.shields.io/badge/-React_Native-0D1117?style=for-the-badge&logo=react_native&labelColor=0D1117)&nbsp;
-![JavaScript](https://img.shields.io/badge/-JavaScript-0D1117?style=for-the-badge&logo=javascript&labelColor=0D1117&textColor=0D1117)&nbsp;
-![TypeScript](https://img.shields.io/badge/-TypeScript-0D1117?style=for-the-badge&logo=typescript&labelColor=0D1117&textColor=0D1117)&nbsp;
-![Figma](https://img.shields.io/badge/-figma-0D1117?style=for-the-badge&logo=figma&labelColor=0D1117)&nbsp;
-![Kotlin](https://img.shields.io/badge/-Kotlin-0D1117?style=for-the-badge&logo=kotlin&labelColor=0D1117&textColor=0D1117)&nbsp;
-![Swift](https://img.shields.io/badge/-Swift-0D1117?style=for-the-badge&logo=swift&labelColor=0D1117&textColor=0D1117)&nbsp;
-
-
-### Tools:
-![Visual Studio](https://img.shields.io/badge/-Visual_Studio-0D1117?style=for-the-badge&logo=visual_studio&logoColor=C8A2C8&labelColor=0D1117)&nbsp;
-![Visual Studio Code](https://img.shields.io/badge/-Visual_Studio_Code-0D1117?style=for-the-badge&logo=Visual_Studio_code&labelColor=0D1117&textColor=0D1117)&nbsp;
-![Git](https://img.shields.io/badge/-Git-0D1117?style=for-the-badge&logo=git&labelColor=0D1117)&nbsp;
-![GitHub](https://img.shields.io/badge/-GitHub-0D1117?style=for-the-badge&logo=github&labelColor=0D1117)&nbsp;
-![Windows](https://img.shields.io/badge/-Windows-0D1117?style=for-the-badge&logo=windows&labelColor=0D1117)&nbsp;
-![microsoft-office](https://img.shields.io/badge/-microsoft_office-0D1117?style=for-the-badge&logo=microsoft_office&labelColor=0D1117)&nbsp;
-![docker](https://img.shields.io/badge/-docker-0D1117?style=for-the-badge&logo=docker&labelColor=0D1117)&nbsp;
- 
-### Other Knowledge:
-![HTML](https://img.shields.io/badge/-HTML-0D1117?style=for-the-badge&logo=html5&labelColor=0D1117)&nbsp;
-![CSS](https://img.shields.io/badge/-CSS-0D1117?style=for-the-badge&logo=CSS3&logoColor=1572B6&labelColor=0D1117)&nbsp;
-![Boostrap](https://img.shields.io/badge/-boostrap-0D1117?style=for-the-badge&logo=bootstrap&labelColor=0D1117)&nbsp;
-![Node.js](https://img.shields.io/badge/-Node.js-0D1117?style=for-the-badge&logo=Node.js&labelColor=0D1117&textColor=0D1117)&nbsp;
-![Dart](https://img.shields.io/badge/-Dart-0D1117?style=for-the-badge&logo=Dart&labelColor=0D1117&textColor=0D1117)&nbsp;
-![FLutter](https://img.shields.io/badge/-Flutter-0D1117?style=for-the-badge&logo=Flutter&labelColor=0D1117&textColor=0D1117)&nbsp;
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0E8080,100:00bfbf&height=130&section=header" />
 
 <div align="center">
-<br><p align="centre"><b>Visitors Count</b></p>  
-<p align="center"><img align="center" src="https://profile-counter.glitch.me/{capitaohelvio}/count.svg" /></p> 
-<br></div>
+  <a href="https://helviocapitao.online">
+    <img src="https://readme-typing-svg.herokuapp.com/?font=JetBrains+Mono&weight=600&size=28&pause=1000&color=00BFBF&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+H%C3%A9lvio+Capit%C3%A3o;Backend+%26+Systems+Software+Engineer;Distributed+Systems+%7C+Data+%26+AI+Engineering" alt="Typing SVG" />
+  </a>
 
-<img width=100% src="https://capsule-render.vercel.app/api?type=waving&color=324F4F&height=120&section=footer"/>
+  <p>
+    Software Engineer based in Luanda, Angola · Building scalable backend architectures, distributed systems, and data-intensive applications.
+  </p>
+
+  <p>
+    <a href="https://helviocapitao.online" target="_blank">
+      <img src="https://img.shields.io/badge/Portfolio-helviocapitao.online-0E8080?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+    </a>
+    <a href="https://www.linkedin.com/in/hélvio-capitão" target="_blank">
+      <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    </a>
+    <a href="mailto:capitaohelvio@gmail.com">
+      <img src="https://img.shields.io/badge/Email-capitaohelvio%40gmail.com-0d1117?style=for-the-badge&logo=gmail&logoColor=00bfbf" alt="Email" />
+    </a>
+  </p>
+</div>
+
+---
+
+### About Me
+
+I'm a Software Engineer focused on **Backend Engineering**, **Distributed Systems**, **Systems Architecture**, and **Data/AI Engineering**, with over 4 years of hands-on experience designing and maintaining production software. Currently pursuing a B.Sc. in Computer Engineering at **ISPTEC**.
+
+- **Focus areas:** Clean Architecture, Domain-Driven Design (DDD), SOLID principles, and high-reliability APIs.
+- **Experience:** Software Engineering at **MoneyFlow**, **Tecno Excelência** (Engineer & Java Instructor), **Inodev**, and **Proficell**.
+- **Environment:** Fedora Workstation (Linux), JetBrains ecosystem (IntelliJ IDEA, DataGrip), and VS Code.
+- **Portfolio:** Check out my projects and background at **[helviocapitao.online](https://helviocapitao.online)**.
+
+---
+
+### Tech Stack
+
+**Languages**
+<p>
+  <img src="https://img.shields.io/badge/Java-0d1117?style=for-the-badge&logo=openjdk&logoColor=ED8B00" alt="Java" />
+  <img src="https://img.shields.io/badge/Python-0d1117?style=for-the-badge&logo=python&logoColor=3776AB" alt="Python" />
+  <img src="https://img.shields.io/badge/C++-0d1117?style=for-the-badge&logo=cplusplus&logoColor=00599C" alt="C++" />
+  <img src="https://img.shields.io/badge/TypeScript-0d1117?style=for-the-badge&logo=typescript&logoColor=3178C6" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/JavaScript-0d1117?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/SQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="SQL" />
+</p>
+
+**Backend, Data & Architecture**
+<p>
+  <img src="https://img.shields.io/badge/Spring-0d1117?style=for-the-badge&logo=spring&logoColor=6DB33F" alt="Spring" />
+  <img src="https://img.shields.io/badge/Node.js-0d1117?style=for-the-badge&logo=nodedotjs&logoColor=5FA04E" alt="Node.js" />
+  <img src="https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Prisma-0d1117?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" />
+  <img src="https://img.shields.io/badge/Apache_Kafka-0d1117?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Apache Kafka" />
+</p>
+
+**DevOps & Tools**
+<p>
+  <img src="https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" />
+  <img src="https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/Linux_(Fedora)-0d1117?style=for-the-badge&logo=fedora&logoColor=51A2DA" alt="Fedora Linux" />
+  <img src="https://img.shields.io/badge/IntelliJ_IDEA-0d1117?style=for-the-badge&logo=intellijidea&logoColor=white" alt="IntelliJ IDEA" />
+  <img src="https://img.shields.io/badge/DataGrip-0d1117?style=for-the-badge&logo=datagrip&logoColor=22D88F" alt="DataGrip" />
+  <img src="https://img.shields.io/badge/VS_Code-0d1117?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC" alt="VS Code" />
+</p>
+
+---
+
+### GitHub Analytics
+
+<div align="center">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=capitaohelvio&show_icons=true&count_private=true&hide_border=true&title_color=00bfbf&icon_color=00bfbf&text_color=c9d1d9&bg_color=0d1117" alt="GitHub Stats" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=capitaohelvio&layout=compact&hide_border=true&title_color=00bfbf&text_color=c9d1d9&bg_color=0d1117" alt="Top Languages" />
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=capitaohelvio&bg_color=0d1117&color=00bfbf&line=0E8080&point=15e5a6&area=true&hide_border=true" alt="GitHub Activity Graph" />
+</div>
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0E8080,100:00bfbf&height=100&section=footer" />
