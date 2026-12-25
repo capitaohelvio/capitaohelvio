@@ -8,7 +8,7 @@
   <a href="https://helviocapitao.online" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-helviocapitao.online-0E8080?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
-  <a href="www.linkedin.com/in/helviocapitao" target="_blank">
+  <a href="https://linkedin.com/in/helviocapitao" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   <a href="mailto:capitaohelvio@gmail.com">
