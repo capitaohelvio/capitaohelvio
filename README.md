@@ -1,8 +1,12 @@
 <div align="center">
 
+<p align="right">
+  <a href="README.md"><strong>EN</strong></a> · <a href="README.pt.md">PT</a>
+</p>
+
 # Hélvio António Capitão
 
-### Software Engineer · Backend & Distributed Systems
+### Software Engineer · Backend, Distributed Systems, Data & AI
 
 <p>
   <a href="https://helviocapitao.online" target="_blank">
@@ -22,7 +26,7 @@
 
 ### About
 
-Software Engineer focused on **backend engineering**, **distributed systems**, **systems architecture**, and **data engineering**, with 4+ years of experience.
+Software Engineer with **4+ years of experience** focused on **backend engineering**, **distributed systems**, **systems architecture**, **data engineering**, and **AI engineering**.
 
 - **Experience:** MoneyFlow · Tecno Excelência (Software Engineer & Java Instructor) · Inodev · Proficell · PNA projects
 - **Architecture:** Clean Architecture · Domain-Driven Design (DDD) · SOLID
@@ -41,15 +45,20 @@ Software Engineer focused on **backend engineering**, **distributed systems**, *
       <img src="https://img.shields.io/badge/SQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="SQL" />
     </td>
     <td valign="top" width="50%">
-      <strong>Backend & Data</strong><br><br>
+      <strong>Backend & Distributed Systems</strong><br><br>
       <img src="https://img.shields.io/badge/Spring-0d1117?style=for-the-badge&logo=spring&logoColor=6DB33F" alt="Spring" />
       <img src="https://img.shields.io/badge/PostgreSQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
-      <img src="https://img.shields.io/badge/Prisma-0d1117?style=for-the-badge&logo=prisma&logoColor=white" alt="Prisma" />
       <img src="https://img.shields.io/badge/Apache_Kafka-0d1117?style=for-the-badge&logo=apachekafka&logoColor=white" alt="Apache Kafka" />
     </td>
   </tr>
   <tr>
-    <td colspan="2" valign="top">
+    <td valign="top" width="50%">
+      <strong>Data & AI Engineering</strong><br><br>
+      <img src="https://img.shields.io/badge/AI_Engineering-0d1117?style=for-the-badge&logo=openai&logoColor=00BFBF" alt="AI Engineering" />
+      <img src="https://img.shields.io/badge/Data_Engineering-0d1117?style=for-the-badge&logo=databricks&logoColor=FF3621" alt="Data Engineering" />
+      <img src="https://img.shields.io/badge/LLMs_&_Agents-0d1117?style=for-the-badge&logo=anthropic&logoColor=D97757" alt="LLMs and Agents" />
+    </td>
+    <td valign="top" width="50%">
       <strong>Tools & Environment</strong><br><br>
       <img src="https://img.shields.io/badge/Docker-0d1117?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" />
       <img src="https://img.shields.io/badge/Git-0d1117?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
